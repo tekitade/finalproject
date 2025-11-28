@@ -1,0 +1,10 @@
+{
+  "main": "final-project.raml",
+  "name": "Final-project",
+  "groupId": "d397e238-d924-4e46-ab65-05322f1be0dd",
+  "assetId": "final-project",
+  "version": "1.0.0",
+  "classifier": "raml",
+  "tags": [],
+  "descriptorVersion": "1.0.0"
+}
